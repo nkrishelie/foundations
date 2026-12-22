@@ -3,6 +3,7 @@ import { LINK_LABELS_RU } from './data/linkLabelsRu';
 import { NODE_REFS } from './data/refs';
 import { MODEL_THEORY_NODES, MODEL_THEORY_LINKS } from './data/modelTheory';
 import { MAGLISH_NODES, MAGLISH_LINKS } from './data/maglish';
+import { BRIDGE_NODES, BRIDGE_LINKS } from './data/bridges';
 
 export { LINK_LABELS_RU };
 
@@ -2866,10 +2867,11 @@ export const NODE_MODULES: { name: string; nodes: Record<string, NodeDefinition>
   { name: 'dataService', nodes: RAW_NODES },
   { name: 'modelTheory', nodes: MODEL_THEORY_NODES },
   { name: 'maglish', nodes: MAGLISH_NODES },
+  { name: 'bridges', nodes: BRIDGE_NODES },
 ];
 
 const ALL_NODES: Record<string, NodeDefinition> = Object.assign({}, ...NODE_MODULES.map(m => m.nodes));
-const ALL_LINKS: RawLink[] = [...RAW_LINKS, ...MODEL_THEORY_LINKS, ...MAGLISH_LINKS];
+const ALL_LINKS: RawLink[] = [...RAW_LINKS, ...MODEL_THEORY_LINKS, ...MAGLISH_LINKS, ...BRIDGE_LINKS];
 
 // Все английские подписи связей (для проверки словаря переводов).
 export const RAW_LINK_LABELS: string[] = ALL_LINKS.flatMap(l => (l.label ? [l.label] : []));

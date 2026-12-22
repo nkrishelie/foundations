@@ -22,6 +22,7 @@ npm run build    # tsc + проверка данных + сборка в dist/
 | `services/dataService.ts` | базовый граф (узлы `RAW_NODES`, связи `RAW_LINKS`), сборка модулей, `getGraphData(lang)` |
 | `services/data/modelTheory.ts` | теория моделей по курсу и эталонные структуры с явной сигнатурой |
 | `services/data/maglish.ts` | раздел «Язык математики» и понятия книги из логики, арифметики и теории множеств |
+| `services/data/bridges.ts` | конструкции и теоремы на стыке разделов: методы конструирования, пополнения, деревья, кардиналы, применения теории моделей |
 | `services/data/linkLabelsRu.ts` | русские подписи связей (ключ — английская подпись) |
 | `services/data/refs.ts` | ссылки узлов: разделы книги, материалы mathem.at, лекции |
 | `types.ts` | форматы `NodeDefinition`, `RawLink`, `NodeRefs` |
